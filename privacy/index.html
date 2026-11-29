@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Pickup IO privacy policy</title>
-<meta name="description" content="Pickup IO does not collect, store, or share your personal information. No accounts, no ads, no tracking. It counts only anonymous app usage.">
+<meta name="description" content="Pickup IO has no account and no ads. A web link stores a game's title, place, time, and the name someone types, then deletes it after the game.">
 <link rel="canonical" href="https://pickup.openseason.org/privacy/">
 <meta name="theme-color" content="#F26B21">
 <meta name="color-scheme" content="light dark">
@@ -14,7 +14,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Pickup IO">
 <meta property="og:title" content="Pickup IO privacy policy">
-<meta property="og:description" content="Pickup IO does not collect, store, or share your personal information. No accounts, no ads, no tracking. It counts only anonymous app usage.">
+<meta property="og:description" content="Pickup IO has no account and no ads. A web link stores a game's title, place, time, and the name someone types, then deletes it after the game.">
 <meta property="og:url" content="https://pickup.openseason.org/privacy/">
 <meta property="og:image" content="https://pickup.openseason.org/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -22,7 +22,7 @@
 <meta property="og:image:alt" content="Pickup IO. Who's in, who's out, who paid. An iMessage app for pickup games.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Pickup IO privacy policy">
-<meta name="twitter:description" content="Pickup IO does not collect, store, or share your personal information. No accounts, no ads, no tracking. It counts only anonymous app usage.">
+<meta name="twitter:description" content="Pickup IO has no account and no ads. A web link stores a game's title, place, time, and the name someone types, then deletes it after the game.">
 <meta name="twitter:image" content="https://pickup.openseason.org/og-image.png">
 <link rel="preload" href="/fonts/archivo-expanded.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
@@ -45,12 +45,21 @@
 
 <main id="main" class="wrap doc">
   <h1><span style="color:var(--ball)">io</span> privacy policy</h1>
-  <p class="meta">Effective October 2026</p>
+  <p class="meta">Effective November 2026</p>
 
-  <p>Pickup IO is an iMessage app for organizing games. It does not collect, store, or share your personal information. There are no accounts, no servers of our own, and no ads. The only thing it sends anywhere is anonymous usage counts, described below.</p>
+  <p>Pickup IO is an iMessage app for organizing games. There is no account and no ads. People using the app keep the full game in the message. A web link lets a friend without the app say if they're in, and one game can run in more than one group chat. What we store for those is below. The app also sends anonymous usage counts.</p>
 
   <h2>Where your game lives</h2>
-  <p>When you send a game, its details (title, time, place, price, the names and answers of people who reply, the waitlist, and any no-show fines) travel inside the iMessage itself, encrypted by Apple like any other message. Only people in that conversation can see it. Pickup IO's developer never receives a copy. If a card's link is opened in a web browser, the game details stay in the part of the link that browsers don't send to websites.</p>
+  <p>When you send a game, the card still travels inside the iMessage, encrypted by Apple like any other message. Only people in that conversation can see that copy. The part of the link that holds the whole roster is not sent to the website.</p>
+
+  <h2>Web link</h2>
+  <p>When you send a game, Pickup IO posts what the web page needs to our server: the title, time, place, length, time zone, max players and minimum, plus how many people are in or waiting and when they tapped. For a game in one chat it posts no names. It never posts phone numbers.</p>
+  <p>A friend without the app opens the link and types a name with In or Out. Anyone with the link can see those names. Their browser keeps a cookie for 30 days so they can change their own answer. Saying In opens 10 minutes after the game is first posted, so Pickup IO users get first dibs. Out works right away.</p>
+  <p>We don't collect phone numbers, emails, or contacts. To stop abuse we count requests for a minute at a time using a one-way hash of the IP address, never the address itself, and delete those counts daily. Nothing is sold or used for ads. We delete the game, including every name, about 30 days after the game ends.</p>
+
+  <h2>Games shared across chats</h2>
+  <p>An organizer can send one game to up to 8 group chats, with one max and one waitlist. For that game, everyone's names and In or Out are shown in every chat, so each phone sends its chat's names and answers to our server. The web page doesn't show them.</p>
+  <p>Each person gets a random ID for that one game. It's made on their phone, and every game gets a different one, so IDs can't be linked across games. We delete these names and IDs with the game, about 30 days after it ends.</p>
 
   <h2>What stays on your device</h2>
   <p>Pickup IO saves your name, your usual game settings, and the latest copy of games you've opened (including any no-show fines in them), so the card stays up to date. This stays on your iPhone and is deleted when you delete IO.</p>
@@ -65,7 +74,7 @@
   <p>To learn which features get used, Pickup IO sends anonymous usage counts to <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a>, a privacy-focused analytics service. A count says something like "a game was created (paid, fines off)" or "a pay link was opened", along with the app version, iOS version, device model and language. To tell devices apart it uses a one-way hashed device identifier that can't be traced back to you. It never includes names, phone numbers, chat contents, game titles, places, amounts or anything you type. These counts are not linked to your identity, not used for tracking or advertising, and not shared with anyone else.</p>
 
   <h2>Children</h2>
-  <p>Pickup IO is not directed at children under 13 and collects no personal information from anyone.</p>
+  <p>Pickup IO is not directed at children under 13.</p>
 
   <h2>Changes and contact</h2>
   <p>If this policy changes, the new version will be posted here with a new date. Questions: <a href="mailto:jason@openseason.org">jason@openseason.org</a>.</p>
