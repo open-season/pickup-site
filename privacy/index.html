@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Pickup IO privacy policy</title>
-<meta name="description" content="Pickup IO has no account and no ads. A web link stores a game's title, place, time, the name someone types, and payment instructions when a game has a cost or a no-show fine, then deletes them after the game.">
+<meta name="description" content="Pickup IO has no account and no ads. A web link stores a game's title, place, time, the name someone types, and payment instructions when a game has a positive buy-in, then deletes them after the game.">
 <link rel="canonical" href="https://pickup.openseason.org/privacy/">
 <meta name="theme-color" content="#F26B21">
 <meta name="color-scheme" content="light dark">
@@ -14,7 +14,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Pickup IO">
 <meta property="og:title" content="Pickup IO privacy policy">
-<meta property="og:description" content="Pickup IO has no account and no ads. A web link stores a game's title, place, time, the name someone types, and payment instructions when a game has a cost or a no-show fine, then deletes them after the game.">
+<meta property="og:description" content="Pickup IO has no account and no ads. A web link stores a game's title, place, time, the name someone types, and payment instructions when a game has a positive buy-in, then deletes them after the game.">
 <meta property="og:url" content="https://pickup.openseason.org/privacy/">
 <meta property="og:image" content="https://pickup.openseason.org/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -22,7 +22,7 @@
 <meta property="og:image:alt" content="Pickup IO. Who's in, who's out, who paid. An iMessage app for pickup games.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Pickup IO privacy policy">
-<meta name="twitter:description" content="Pickup IO has no account and no ads. A web link stores a game's title, place, time, the name someone types, and payment instructions when a game has a cost or a no-show fine, then deletes them after the game.">
+<meta name="twitter:description" content="Pickup IO has no account and no ads. A web link stores a game's title, place, time, the name someone types, and payment instructions when a game has a positive buy-in, then deletes them after the game.">
 <meta name="twitter:image" content="https://pickup.openseason.org/og-image.png">
 <link rel="preload" href="/fonts/archivo-expanded.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
@@ -53,8 +53,8 @@
   <p>When you send a game, the card still travels inside the iMessage, encrypted by Apple like any other message. Only people in that conversation can see that copy. The part of the link that holds the whole roster is not sent to the website.</p>
 
   <h2>Web link</h2>
-  <p>When you send a game, Pickup IO posts what the web page needs to our server, which runs on Cloudflare: the title, time, place, length, time zone, max players and minimum, plus how many people are in or waiting and when they tapped. For a game with a cost, or with no-show fines on, it also posts the cost and any payment instructions the organizer added. For a game in one chat it posts no names. Answering a game never asks for a phone number or email. Payment instructions are covered under Payments.</p>
-  <p>A friend without the app opens the link and types a name with In or Out. Anyone with the link can see those names. Their browser keeps a cookie for 30 days, holding that name and a random code, so only that browser can change their answer. Saying In opens 10 minutes after the game is first posted, so Pickup IO users get first dibs. Out works right away.</p>
+  <p>When you send a game, Pickup IO posts what the web page needs to our server, which runs on Cloudflare: the title, time, place, length, time zone, max players and minimum, plus how many people are in or waiting and when they tapped. For a paid game, with a positive buy-in, it also posts the cost and any payment handles the organizer added. Zelle and Apple Cash upload only from a v1.2 card. A fines-only game keeps payment handles on the iMessage card. A game in one chat posts no player names, unless the organizer turns on head start, which can upload priority player names. When a web name matches a Pickup IO player, that matching web player name can be sent in ioSameAs to avoid a duplicate entry. Answering a game never asks for a phone number or email. Payment instructions are covered under Payments.</p>
+  <p>A friend without the app opens the link and types a name with In or Out. Anyone with the link can see those names. Their browser keeps a cookie for 30 days, holding that name and a random code, so only that browser can change their answer. On a new v1.2 game, saying In opens right away unless the organizer turns on a head start. Older builds that omit headStart still wait 10 minutes, so Pickup IO users get first dibs. Out works right away.</p>
   <p>We don't collect contacts. To stop abuse we count requests for a minute at a time using a one-way hash of the IP address, never the address itself, and delete those counts daily. Nothing is sold or used for ads. We delete the game, including every name and any payment instructions, about 30 days after the game ends.</p>
 
   <h2>Games shared across chats</h2>
@@ -69,7 +69,7 @@
 
   <h2>Payments</h2>
   <p>Pickup IO does not handle money. When a game has a cost, or no-show fines are on, the organizer can add how to pay: a Venmo username, a Cash App $cashtag, or a Zelle or Apple Cash handle. A Zelle or Apple Cash handle may be a phone number or an email address. Those payment instructions travel in the iMessage with the rest of the game, so people in that chat can see them.</p>
-  <p>Pickup IO also stores those payment instructions on our Cloudflare server so the web page can show them. The web page shows them only to a player confirmed In with a spot. Someone who is Out, on the waitlist, or hasn't answered does not see them there. A free game with fines off does not collect or store payment handles. Payment info is never sold or used for marketing, and it is deleted with the game, about 30 days after the game ends. The organizer can change or remove it by updating the game.</p>
+  <p>Pickup IO stores those payment instructions on our Cloudflare server only for a paid game, so the web page can show them. Zelle and Apple Cash upload only from a v1.2 card. A fines-only game keeps the handles on the iMessage card and does not store them on Cloudflare. The web page shows uploaded handles only to a player confirmed In with a spot. Someone who is Out, on the waitlist, or hasn't answered does not see them there. A free game does not store payment handles. Payment info is never sold or used for marketing, and it is deleted with the game, about 30 days after the game ends. The organizer can change or remove it by updating the game.</p>
   <p>Pay buttons open Venmo or Cash App with an amount filled in, or copy Zelle or Apple Cash details. Those payments follow Venmo's, Cash App's, Zelle's, and Apple Cash's own privacy policies.</p>
 
   <h2>Anonymous usage counts</h2>
