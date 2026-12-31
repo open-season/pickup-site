@@ -3,11 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Pickup IO · Who’s in, who’s out, who paid</title>
+<title>Pickup IO — OpenSeason</title>
 <meta name="description" content="Who's in, who's out, who paid. A free iMessage app for pickup games. No account, no tracking.">
 <link rel="canonical" href="https://pickup.openseason.org/">
-<meta name="theme-color" content="#F26B21">
-<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#0b1220">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -24,47 +23,68 @@
 <meta name="twitter:title" content="Pickup IO · Who’s in, who’s out, who paid">
 <meta name="twitter:description" content="Who's in, who's out, who paid. A free iMessage app for pickup games. No account, no tracking.">
 <meta name="twitter:image" content="https://pickup.openseason.org/og-image.png">
-<link rel="preload" href="/fonts/archivo-expanded.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="/" aria-label="Pickup IO home">
-      <img class="logo-light" src="/logo.svg" alt="Pickup IO" width="270" height="120">
-      <img class="logo-dark" src="/logo-white.svg" alt="Pickup IO" width="270" height="120">
-    </a>
+    <div class="brand-group">
+      <a class="os-home" href="https://openseason.org" aria-label="OpenSeason home">
+        <img src="/assets/os-mark.png" alt="" width="32" height="32">
+        <span>OPENSEASON</span>
+      </a>
+      <span class="brand-sep" aria-hidden="true"></span>
+      <a class="product-link" href="/">Pickup IO</a>
+    </div>
     <nav aria-label="Main">
       <a class="hide-sm" href="/#how">How it works</a>
       <a class="hide-sm" href="/#faq">FAQ</a>
-      <a href="/support/">Support</a>
+      <a class="hide-sm" href="/support/">Support</a>
+      <a class="btn-primary" href="https://apps.apple.com/us/app/pickup-io-hoops-rsvps/id6838355310">Get Pickup IO</a>
     </nav>
   </div>
 </header>
 
 <main id="main">
-<section class="hero" style="padding-top:20px">
+<section class="hero">
+  <div class="court" aria-hidden="true">
+    <svg viewBox="-3 -3 90 56" preserveAspectRatio="xMidYMid meet" fill="none" aria-hidden="true" focusable="false">
+      <path class="keys" vector-effect="non-scaling-stroke" d="M0 19H19V31H0Z M84 19H65V31H84Z" />
+      <g class="badminton"><path vector-effect="non-scaling-stroke" d="M9 3h20v44h-20Z M10.5 3L10.5 47 M27.5 3L27.5 47 M9 25L29 25 M9 18.5L29 18.5 M9 31.5L29 31.5 M9 5.5L29 5.5 M9 44.5L29 44.5 M19 3L19 18.5 M19 31.5L19 47 M32 3h20v44h-20Z M33.5 3L33.5 47 M50.5 3L50.5 47 M32 25L52 25 M32 18.5L52 18.5 M32 31.5L52 31.5 M32 5.5L52 5.5 M32 44.5L52 44.5 M42 3L42 18.5 M42 31.5L42 47 M55 3h20v44h-20Z M56.5 3L56.5 47 M73.5 3L73.5 47 M55 25L75 25 M55 18.5L75 18.5 M55 31.5L75 31.5 M55 5.5L75 5.5 M55 44.5L75 44.5 M65 3L65 18.5 M65 31.5L65 47" /></g>
+      <g class="volleyball"><path vector-effect="non-scaling-stroke" d="M12.5 10.25h59v29.5h-59Z M42 10.25L42 39.75 M32.167 10.25L32.167 39.75 M51.833 10.25L51.833 39.75" /></g>
+      <g class="basketball">
+        <path vector-effect="non-scaling-stroke" d="M0 0h84v50h-84Z M42 0L42 50 M36 25a6 6 0 1 0 12 0a6 6 0 1 0 -12 0Z M0 19H19V31H0 M19 19A6 6 0 0 1 19 31 M0 5.961A19.75 19.75 0 1 1 0 44.039 M5.25 21A4 4 0 0 1 5.25 29 M4 22L4 28 M4.5 25a0.75 0.75 0 1 0 1.5 0a0.75 0.75 0 1 0 -1.5 0Z M84 19H65V31H84 M65 19A6 6 0 0 0 65 31 M84 5.961A19.75 19.75 0 1 0 84 44.039 M78.75 21A4 4 0 0 0 78.75 29 M80 22L80 28 M78 25a0.75 0.75 0 1 0 1.5 0a0.75 0.75 0 1 0 -1.5 0Z" />
+        <path vector-effect="non-scaling-stroke" d="M19 31A6 6 0 0 1 19 19 M65 31A6 6 0 0 0 65 19" stroke-dasharray="3 4" />
+      </g>
+    </svg>
+  </div>
   <div class="wrap">
     <div>
-      <p class="eyebrow">iMessage app for pickup games</p>
-      <h1>Who’s in, who’s out, who paid.</h1>
-      <p class="lede">Send a game to the group chat. Everyone taps In or Out. Done.</p>
-      <a class="store-badge" href="https://apps.apple.com/us/app/pickup-io-hoops-rsvps/id6838355310">
-        <img src="/assets/app-store-badge.svg" width="144" height="48" alt="Download on the App Store">
-      </a>
+      <h1>Who’s in, who’s out, <span class="accent">who paid.</span></h1>
+      <p class="lede">Send a pickup game to your iMessage group chat. Everyone taps In or Out, claims a spot, and pays their share.</p>
+      <div class="hero-actions">
+        <a class="store-badge" href="https://apps.apple.com/us/app/pickup-io-hoops-rsvps/id6838355310">
+          <img src="/assets/app-store-badge.svg" width="144" height="48" alt="Download on the App Store">
+        </a>
+      </div>
       <ul class="facts">
-        <li>Free</li><li>iPhone</li><li>No account</li>
+        <li>Free</li>
+        <li>iPhone iMessage app</li>
+        <li>No account required</li>
       </ul>
     </div>
-    <figure class="chat" role="img" aria-label="Illustration: a Pickup IO game card in a group chat showing 8 in and 2 out, 2 spots left, with $10 court money.">
+    <figure class="chat" aria-label="Illustration: a Pickup IO game card in a group chat showing 8 in and 2 out, 2 spots left, with $10 court money.">
       <div class="chat-head" aria-hidden="true"><b>Tuesday Hoops</b>Today 4:12 PM</div>
       <div aria-hidden="true">
         <div class="msg"><span class="who">Marcus</span><span class="bub">we running tonight?</span></div>
-        <div class="msg me"><span class="bub">Yep, tap in 👇</span></div>
+        <div class="msg me"><span class="bub">Yep, tap in</span></div>
         <div class="msg me">
           <div class="board">
-            <div class="bt"><div class="t">PICKUP BASKETBALL</div><div class="s">Tonight 7:00 PM · Rec center</div></div>
+            <div class="bt"><div class="t">PICKUP BASKETBALL</div><div class="s">Tonight 7:00 PM — Rec center</div></div>
             <div class="score"><div class="in"><b>8</b><span>IN</span></div><div class="out"><b>2</b><span>OUT</span></div></div>
             <div class="bs">2 spots left</div>
             <div class="bf"><span class="cost">$10 court</span><span class="app"><img src="/favicon.svg" alt="">Pickup IO</span></div>
@@ -79,56 +99,53 @@
 
 <section id="how" class="alt">
   <div class="wrap">
-    <p class="eyebrow">How it works</p>
-    <h2>Three taps.</h2>
+    <h2>How it works</h2>
     <ol class="steps">
-      <li><span class="n">1</span><h3>Send the game</h3><p>Your usual game, one tap from Messages.</p></li>
-      <li><span class="n">2</span><h3>Tap <span class="pill in">In</span> or <span class="pill out">Out</span></h3><p>Plus guests. Change your mind any time.</p></li>
-      <li><span class="n">3</span><h3>Count and collect</h3><p>The score shows on the card. Pay with Venmo or Cash App.</p></li>
+      <li><span class="n">1</span><h3>Send the game</h3><p>Post your usual run in one tap from Messages.</p></li>
+      <li><span class="n">2</span><h3>Tap <span class="pill in">In</span> or <span class="pill out">Out</span></h3><p>Add guests or change your answer any time.</p></li>
+      <li><span class="n">3</span><h3>Count and collect</h3><p>The headcount updates on the card. Pay with Venmo or Cash App.</p></li>
     </ol>
   </div>
 </section>
 
 <section id="features">
   <div class="wrap">
-    <p class="eyebrow">Built for real runs</p>
-    <h2>Full games, handled.</h2>
+    <h2>Full games, handled</h2>
     <ul class="feats">
-      <li><b>Quick dates</b><span>Tonight, tomorrow, or next week. One tap.</span></li>
-      <li><b>Player cap</b><span>Set a max. Extra Ins join the waitlist.</span></li>
-      <li><b>Next in line is in</b><span>Someone drops? The next person moves in, and the card names them.</span></li>
-      <li><b>Spots left</b><span>“Need 2 more” or “3 spots left,” right on the card.</span></li>
-      <li><b>No-show fine</b><span>Off unless you turn it on. Skip a game? Pay it before you tap In again in that chat.</span></li>
+      <li><b>Quick dates</b><span>Tonight, tomorrow, or next week in one tap.</span></li>
+      <li><b>Player cap</b><span>Set a maximum. Extra Ins join the waitlist automatically.</span></li>
+      <li><b>Waitlist promotion</b><span>When someone drops, the next person moves in and the card names them.</span></li>
+      <li><b>Spots left</b><span>See “Need 2 more” or “3 spots left” right on the card.</span></li>
+      <li><b>Optional no-show fine</b><span>Off by default. Skip a game? Pay the fine before tapping In again in that chat.</span></li>
     </ul>
     <div class="shots duo">
-      <figure><img src="/assets/shots/pick.jpg" width="600" height="716" loading="lazy" alt="Pickup IO's new-game form: day chips for Tonight, Tomorrow, Sat and Sun, a start time, Max players 15 and Needed to play 10."><figcaption>Pick a day. Set the cap.</figcaption></figure>
+      <figure><img src="/assets/shots/pick.jpg" width="600" height="716" loading="lazy" alt="Pickup IO's new-game form: day chips for Tonight, Tomorrow, Sat and Sun, a start time, Max players 15 and Needed to play 10."><figcaption>Pick a day and set the cap.</figcaption></figure>
       <figure><img src="/assets/shots/fine.jpg" width="600" height="716" loading="lazy" alt="A player's card with a $5 no-show fine and Pay with Venmo and Pay with Cash App buttons. Tapping I paid lets them tap In."><figcaption>Optional no-show fines.</figcaption></figure>
     </div>
     <p class="muted shots-note">Screens from the app.</p>
   </div>
 </section>
 
-<section id="who">
+<section id="who" class="alt">
   <div class="wrap">
-    <p class="eyebrow">For everyone in the chat</p>
-    <h2>No more forty texts.</h2>
+    <h2>For players and organizers</h2>
     <div class="two">
       <div class="panel">
-        <h3><span class="tag" aria-hidden="true"></span>Players</h3>
+        <h3>Players</h3>
         <ul class="ticks">
-          <li>Tap In or Out.</li>
-          <li>Full? Join the waitlist.</li>
+          <li>Tap In or Out in Messages.</li>
+          <li>Join the waitlist when a run is full.</li>
           <li>Bring guests with + and −.</li>
-          <li>Pay your share, amount filled in.</li>
+          <li>Pay your share with the amount filled in.</li>
         </ul>
       </div>
       <div class="panel">
-        <h3><span class="tag" aria-hidden="true"></span>Organizers</h3>
+        <h3>Organizers</h3>
         <ul class="ticks">
-          <li>Your usual game, one tap away.</li>
-          <li>Set a cap and a minimum. Fines if you want.</li>
-          <li>See who hasn’t answered.</li>
-          <li>Remind whoever still owes.</li>
+          <li>Send your usual game in one tap.</li>
+          <li>Set a cap, a minimum, and optional fines.</li>
+          <li>See who has not answered yet.</li>
+          <li>Remind whoever still owes court money.</li>
         </ul>
       </div>
     </div>
@@ -137,31 +154,28 @@
 
 <section id="private" class="private">
   <div class="wrap">
-    <p class="eyebrow">Private by design</p>
-    <h2>Your game lives in your messages.</h2>
-    <p class="lede">The full game rides in the iMessage. The web link keeps just enough for friends without the app, and it’s deleted about 30 days after the game.</p>
+    <h2>Your game lives in your messages</h2>
+    <p class="lede">The full game rides in the iMessage. The web link keeps only what friends without the app need, and deletes it about 30 days after the game.</p>
     <div class="trio">
       <div><b>No account</b><p>Nothing to sign up for.</p></div>
       <div><b>Name only</b><p>Web answers need just a name.</p></div>
       <div><b>No tracking</b><p>No ads. Just anonymous usage counts.</p></div>
     </div>
-    <p style="margin:0"><a href="/privacy/">Privacy policy</a></p>
+    <p style="margin:0"><a href="/privacy/">Read the privacy policy</a></p>
   </div>
 </section>
 
-<section id="soon" class="cta alt">
+<section id="soon" class="cta">
   <div class="wrap">
-    <p class="eyebrow">Available now</p>
-    <h2>Get Pickup IO.</h2>
-    <p class="lede">Free, for iPhone.</p>
-    <a class="store-text-link" href="https://apps.apple.com/us/app/pickup-io-hoops-rsvps/id6838355310">Get Pickup IO on the App Store</a>
+    <h2>Get Pickup IO</h2>
+    <p class="lede">Free for iPhone.</p>
+    <a class="btn-mint" href="https://apps.apple.com/us/app/pickup-io-hoops-rsvps/id6838355310">Download on the App Store</a>
   </div>
 </section>
 
 <section id="faq">
   <div class="wrap">
-    <p class="eyebrow">FAQ</p>
-    <h2>Good questions.</h2>
+    <h2>Frequently asked questions</h2>
     <div class="faq">
       <details><summary>How does the waitlist work?</summary>
         <p>Once the game is full, tapping In puts you in line. When someone drops, the next person is in, and the card’s message names them: “Ray, you’re in · Jordan dropped.”</p></details>
@@ -185,13 +199,18 @@
 </main>
 <footer>
   <div class="wrap">
-    <a class="mini" href="/"><img src="/favicon.svg" alt="" width="28" height="28">Pickup IO</a>
+    <a class="os-foot-brand" href="https://openseason.org" aria-label="OpenSeason home">
+      <img src="/assets/os-mark.png" alt="" width="28" height="28">
+      <span>OPENSEASON</span>
+    </a>
     <nav aria-label="Footer">
+      <a href="/">Pickup IO</a>
       <a href="/privacy/">Privacy</a>
       <a href="/support/">Support</a>
+      <a href="https://openseason.org/">OpenSeason</a>
       <a href="mailto:jason@openseason.org">jason@openseason.org</a>
     </nav>
-    <p class="org" style="margin:0">An <a href="https://openseason.org">OpenSeason PBC</a> project</p>
+    <p class="org">OpenSeason Public Benefit Corporation</p>
   </div>
 </footer>
 </body>
