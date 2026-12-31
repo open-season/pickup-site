@@ -94,37 +94,43 @@ header.top .wrap {
 .brand-group {
   display: flex;
   align-items: center;
-  gap: 14px;
+  gap: 10px;
   min-width: 0;
 }
-.os-home {
+.product-link {
   display: inline-flex;
   align-items: center;
-  gap: 9px;
+  gap: 8px;
+  flex: none;
   text-decoration: none;
   color: var(--chrome-ink);
-  font-family: var(--font-display);
-  font-size: 1.5rem;
-  letter-spacing: 0.03em;
-  line-height: 1;
+  font-weight: 700;
+  font-size: 1.125rem;
+  line-height: 1.2;
   white-space: nowrap;
 }
-.os-home img { width: 32px; height: 32px; border-radius: 50%; }
-.os-home:hover { color: var(--mint); }
-.brand-sep {
-  width: 1px;
-  height: 22px;
-  background: var(--chrome-line);
+.product-link .product-icon {
+  width: 32px;
+  height: 32px;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
   flex: none;
-}
-.product-link {
-  text-decoration: none;
-  color: var(--chrome-text);
-  font-weight: 600;
-  font-size: 0.9375rem;
-  white-space: nowrap;
+  border-radius: 22%;
 }
 .product-link:hover { color: var(--mint); }
+.brand-by {
+  color: var(--chrome-muted);
+  font-size: 0.875rem;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+header.top .brand-by a {
+  color: var(--chrome-text);
+  text-decoration: underline;
+  text-decoration-color: var(--chrome-muted);
+  text-underline-offset: 3px;
+}
+header.top .brand-by a:hover { color: var(--mint); }
 
 header.top nav {
   display: flex;
@@ -139,17 +145,18 @@ header.top nav a {
   white-space: nowrap;
 }
 header.top nav a:hover { color: var(--chrome-ink); }
-header.top nav a.btn-primary {
-  background: var(--mint);
-  color: var(--mint-ink);
-  font-weight: 700;
-  padding: 9px 16px;
-  border-radius: 10px;
-  line-height: 1.2;
+header.top nav a.header-store {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  line-height: 0;
 }
-header.top nav a.btn-primary:hover {
-  background: #16f088;
-  color: var(--mint-ink);
+header.top nav .header-store img {
+  width: auto;
+  height: 40px;
+  max-width: none;
+  aspect-ratio: 119.66407 / 40;
+  object-fit: contain;
 }
 
 /* Typography */
@@ -692,7 +699,6 @@ footer .org a { color: var(--mint); }
 @media (max-width: 520px) {
   header.top .wrap { gap: 10px; }
   header.top nav { gap: 12px; }
-  .brand-sep, .product-link { display: none; }
   section { padding: 48px 0; }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -715,40 +721,27 @@ footer .org a { color: var(--mint); }
 }
 img { object-fit: contain; flex-shrink: 0; }
 
-/* Pickup IO app icon beside its wordmark in the shared header. */
-.product-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  flex: none;
-}
-.product-link .product-icon {
-  width: 28px;
-  height: 28px;
-  aspect-ratio: 1 / 1;
-  object-fit: contain;
-  flex: none;
-  border-radius: 22%;
-}
-@media (max-width: 520px) {
-  .brand-sep { display: none; }
-  .product-link { display: inline-flex; }
-  .product-name {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    overflow: hidden;
-    clip-path: inset(50%);
-    white-space: nowrap;
+/* Stack the attribution beside the app icon when space is limited. */
+@media (max-width: 440px) {
+  .brand-group {
+    position: relative;
+    padding-bottom: 17px;
   }
+  .product-link .product-icon {
+    position: relative;
+    top: 8.5px;
+  }
+  .brand-by {
+    position: absolute;
+    left: 40px;
+    bottom: 0;
+    font-size: 0.75rem;
+  }
+  header.top nav { flex: none; }
 }
-
 @media (max-width: 400px) {
   header.top .wrap {
     padding-left: max(16px, env(safe-area-inset-left));
     padding-right: max(16px, env(safe-area-inset-right));
   }
-  .brand-group { gap: 10px; }
-  .os-home { gap: 6px; font-size: 1.375rem; }
-  header.top nav a.btn-primary { padding-inline: 12px; }
 }
