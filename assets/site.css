@@ -714,3 +714,41 @@ footer .org a { color: var(--mint); }
   flex: none;
 }
 img { object-fit: contain; flex-shrink: 0; }
+
+/* Pickup IO app icon beside its wordmark in the shared header. */
+.product-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex: none;
+}
+.product-link .product-icon {
+  width: 28px;
+  height: 28px;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+  flex: none;
+  border-radius: 22%;
+}
+@media (max-width: 520px) {
+  .brand-sep { display: none; }
+  .product-link { display: inline-flex; }
+  .product-name {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 400px) {
+  header.top .wrap {
+    padding-left: max(16px, env(safe-area-inset-left));
+    padding-right: max(16px, env(safe-area-inset-right));
+  }
+  .brand-group { gap: 10px; }
+  .os-home { gap: 6px; font-size: 1.375rem; }
+  header.top nav a.btn-primary { padding-inline: 12px; }
+}
